@@ -1,0 +1,3 @@
+db.url=jdbc:mysql://127.0.0.1:3306/sistema_hotelero?useUnicode=true&characterEncoding=UTF-8&serverTimezone=America/Panama
+db.username=root
+db.password=

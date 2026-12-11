@@ -1,0 +1,7 @@
+/config.properties
+/target/
+/.idea/
+*.iml
+/.m2-check/
+/dependency-reduced-pom.xml
+/src/main/java/com/sistemahotelero/oracleJdk-27/
